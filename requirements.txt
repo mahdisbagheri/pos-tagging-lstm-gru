@@ -1,0 +1,8 @@
+torch
+numpy
+matplotlib
+seaborn
+pandas
+ipython
+jupyter
+pytest

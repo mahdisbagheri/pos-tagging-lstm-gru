@@ -43,3 +43,18 @@ Open [pos_tagging.ipynb](pos_tagging.ipynb) in Jupyter. The companion modules `p
 ## Limitations and attribution
 
 Models differ in parameter count and training cost, so the comparison does not isolate bidirectionality. No repeated-seed uncertainty was reported. Adapted from supplied academic starter code; verify redistribution rights before reuse.
+
+## Recorded results visualization
+
+![Recorded experiment comparison](figures/recorded_results.svg)
+
+## Dataset configuration and validation checks
+
+Set `PROJECT_DATA_DIR` to the input directory (standard: `data/`). Run from the repository root.
+
+```bash
+pip install -r requirements.txt
+python -m pytest -q
+```
+
+Tests check notebook syntax and selected model behavior; the full training runs are not part of the test suite.
