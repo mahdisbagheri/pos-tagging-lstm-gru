@@ -38,7 +38,7 @@ BiLSTM performed best in this experiment, particularly for long sentences.
 
 ## Getting started
 
-Open [pos_tagging.ipynb](pos_tagging.ipynb) in Jupyter. The companion modules `pos_lstm.py`, `data_utils.py` and `training_utils.py` are required but not yet included. Dataset: [UD English-EWT](https://github.com/UniversalDependencies/UD_English-EWT).
+Open [pos_tagging.ipynb](pos_tagging.ipynb) in Jupyter. The companion modules `pos_lstm.py`, `data_utils.py` and `training_utils.py` are included. The data helper downloads missing official splits into `data/` (or `PROJECT_DATA_DIR`); place the original splits there for exact dataset reproduction. Dataset: [UD English-EWT](https://github.com/UniversalDependencies/UD_English-EWT).
 
 ## Limitations and attribution
 
@@ -58,3 +58,6 @@ python -m pytest -q
 ```
 
 Tests check notebook syntax and selected model behavior; the full training runs are not part of the test suite.
+
+
+The manual LSTM cell passed a local CPU forward and input-gradient comparison against PyTorch. Full training was not repeated.
